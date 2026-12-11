@@ -1,7 +1,8 @@
 # CS-300 Data Structures and Algorithms: Portfolio
 
-**Student:** Rolfe H. Green
-**Course:** CS-300, Southern New Hampshire University
+**Student:** Rolfe H. Green  
+**School:** Southern New Hampshire University, Computer Science Department  
+**Course:** CS-300 Data Structures and Algorithms  
 **Language:** C++
 
 ## What's in this repository
